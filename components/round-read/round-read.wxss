@@ -1,0 +1,257 @@
+.read-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48rpx 36rpx 40rpx;
+  min-height: 780rpx;
+  box-sizing: border-box;
+}
+
+/* 年级徽标（仅学段词：小学/初中/高中册） */
+.grade-chip {
+  font-size: 22rpx;
+  color: var(--brand-deep);
+  background: #FFFFFF;
+  border: 1rpx solid #D8E6DD;
+  border-radius: 999rpx;
+  padding: 4rpx 20rpx;
+  margin-bottom: 16rpx;
+}
+
+.word {
+  font-size: 76rpx;
+  font-weight: 700;
+  color: var(--text-1);
+  letter-spacing: 2rpx;
+  line-height: 1.2;
+}
+
+.phonetic {
+  margin-top: 12rpx;
+  font-size: 30rpx;
+  color: var(--text-2);
+}
+
+.meaning {
+  margin-top: 24rpx;
+  font-size: 34rpx;
+  color: var(--brand-deep);
+  background: var(--brand-light);
+  padding: 12rpx 32rpx;
+  border-radius: 999rpx;
+}
+
+/* 音节提示 */
+.syllables {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-top: 28rpx;
+}
+.syl-label {
+  font-size: 20rpx;
+  color: var(--text-3);
+  letter-spacing: 2rpx;
+}
+.syl-list {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+.syl-item {
+  font-size: 26rpx;
+  color: var(--text-2);
+  background: #F2F6F3;
+  padding: 4rpx 14rpx;
+  border-radius: 8rpx;
+  font-weight: 600;
+}
+.syl-item + .syl-item {
+  position: relative;
+}
+
+/* 常用搭配 */
+.phrases {
+  width: 100%;
+  margin-top: 32rpx;
+  background: #F7FAF8;
+  border: 2rpx solid #EDF2EE;
+  border-radius: 20rpx;
+  padding: 22rpx 28rpx;
+  box-sizing: border-box;
+}
+.phrases-title {
+  font-size: 20rpx;
+  color: var(--text-3);
+  letter-spacing: 3rpx;
+  margin-bottom: 12rpx;
+}
+.phrase {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 14rpx 0;
+}
+.phrase + .phrase {
+  border-top: 2rpx solid #EDF2EE;
+}
+.phrase-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+  min-width: 0;
+}
+.ph-en {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: var(--text-1);
+}
+.ph-zh {
+  font-size: 24rpx;
+  color: var(--text-2);
+}
+.ph-play {
+  font-size: 28rpx;
+  opacity: 0.55;
+}
+
+/* 声波动画 */
+.wave {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  height: 64rpx;
+  margin: 32rpx 0 8rpx;
+  opacity: 0.25;
+  transition: opacity 0.3s;
+}
+.wave.on {
+  opacity: 1;
+}
+.wave .bar {
+  width: 8rpx;
+  border-radius: 8rpx;
+  background: var(--brand);
+  height: 16rpx;
+}
+.wave.on .bar {
+  animation: wave 1s ease-in-out infinite;
+}
+.wave.on .b2 { animation-delay: 0.15s; }
+.wave.on .b3 { animation-delay: 0.3s; }
+.wave.on .b4 { animation-delay: 0.45s; }
+.wave.on .b5 { animation-delay: 0.6s; }
+
+@keyframes wave {
+  0%, 100% { height: 16rpx; }
+  50% { height: 56rpx; }
+}
+
+.audio-row {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 16rpx;
+}
+
+.audio-btn {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  background: var(--brand-light);
+  color: var(--brand-deep);
+  font-size: 26rpx;
+  padding: 16rpx 28rpx;
+  border-radius: 999rpx;
+}
+.audio-btn.disabled {
+  opacity: 0.4;
+}
+.audio-btn.eval.recording {
+  background: #FDECEC;
+  color: #D9534F;
+}
+.audio-btn.eval.pass {
+  background: var(--brand);
+  color: #fff;
+}
+
+/* 跟读评测结果 */
+.eval-tip {
+  margin-top: 16rpx;
+  font-size: 24rpx;
+  color: var(--text-3);
+}
+.eval-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6rpx;
+  margin-top: 18rpx;
+  padding: 20rpx 36rpx;
+  border-radius: 20rpx;
+  background: #F7FAF8;
+  border: 2rpx solid #EDF2EE;
+}
+.eval-card.pass {
+  background: var(--brand-light);
+  border-color: rgba(46, 158, 107, 0.25);
+}
+.eval-card.fail {
+  background: #FFF8F2;
+  border-color: #F6E3CF;
+}
+.eval-score {
+  font-size: 52rpx;
+  font-weight: 700;
+  color: var(--brand-deep);
+  line-height: 1.1;
+  font-family: 'DIN Alternate', 'Helvetica Neue', sans-serif;
+}
+.eval-card.fail .eval-score {
+  color: #C87A2E;
+}
+.eval-unit {
+  font-size: 22rpx;
+  color: var(--text-2);
+}
+.eval-said {
+  font-size: 22rpx;
+  color: var(--text-3);
+  margin-top: 4rpx;
+}
+.eval-hint {
+  font-size: 20rpx;
+  color: var(--text-3);
+}
+
+/* 操作按钮吸底 */
+.actions {
+  display: flex;
+  gap: 24rpx;
+  margin-top: auto;
+  padding-top: 40rpx;
+  width: 100%;
+}
+
+.btn {
+  flex: 1;
+  text-align: center;
+  padding: 26rpx 0;
+  border-radius: 20rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+.btn.primary {
+  background: var(--brand);
+  color: #fff;
+  box-shadow: 0 8rpx 24rpx rgba(46, 158, 107, 0.3);
+}
+.btn.primary:active {
+  background: var(--brand-deep);
+}
+.btn.ghost {
+  background: #fff;
+  color: var(--text-2);
+  border: 2rpx solid #E3E8E4;
+}

@@ -1,0 +1,60 @@
+.study {
+  min-height: 100vh;
+  padding: 24rpx 32rpx 48rpx;
+  box-sizing: border-box;
+}
+
+.study-top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+.study-count {
+  margin-left: auto;
+  font-size: 26rpx;
+  color: var(--text-3);
+}
+.study-count .num {
+  color: var(--brand-deep);
+  font-size: 32rpx;
+}
+
+.study-meta {
+  display: flex;
+  gap: 16rpx;
+  margin: 8rpx 8rpx 24rpx;
+}
+.meta-chip {
+  font-size: 22rpx;
+  padding: 6rpx 16rpx;
+  border-radius: 999rpx;
+}
+.chip-new {
+  background: var(--brand-light);
+  color: var(--brand-deep);
+}
+.chip-review {
+  background: #FDF3E7;
+  color: var(--warn);
+}
+
+.round-wrap {
+  min-height: 800rpx;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 200rpx;
+}
+.empty-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: var(--brand-deep);
+}
+.empty-sub {
+  margin-top: 16rpx;
+  font-size: 26rpx;
+  color: var(--text-3);
+}

@@ -1,0 +1,18 @@
+<view class="retest">
+  <view class="retest-head card">
+    <view class="rh-title">拼对即移出错题本</view>
+    <view class="rh-sub">根据中文提示，点选音节块拼出单词</view>
+  </view>
+
+  <view class="retest-body card" wx:if="{{word}}">
+    <round-spell word="{{word}}" pool="{{pool}}" bind:result="onSpellResult" />
+  </view>
+
+  <view class="retest-word card" wx:if="{{word}}">
+    <view class="rw-row">
+      <text class="rw-word">{{word.word}}</text>
+      <text class="rw-tag">错过 {{word.wrongCount || 1}} 次</text>
+    </view>
+    <text class="rw-sub">{{word.phonetic}} · {{word.pos}} {{word.meaning}}</text>
+  </view>
+</view>

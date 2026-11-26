@@ -1,0 +1,8 @@
+{
+  "name": "word-checkin",
+  "version": "1.0.0",
+  "description": "单词轻松刷：KET/PET 单词学习小程序（遗忘曲线 + 三轮闯关）",
+  "dependencies": {
+    "tdesign-miniprogram": "^1.6.0"
+  }
+}

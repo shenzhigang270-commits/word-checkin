@@ -1,0 +1,78 @@
+.dots {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 16rpx 0 8rpx;
+}
+
+.dot-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 88rpx;
+}
+
+.dot {
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 50%;
+  background: #E3E8E4;
+  color: #fff;
+  font-size: 20rpx;
+  line-height: 36rpx;
+  text-align: center;
+  transition: all 0.35s ease;
+}
+
+/* 当前进行中：点亮 + 光晕 + 呼吸 */
+.dot-item.on .dot {
+  background: var(--brand);
+  box-shadow: 0 0 0 10rpx var(--brand-light);
+  animation: breathe 1.8s ease-in-out infinite;
+}
+
+/* 已完成：实心点亮 + 对勾 */
+.dot-item.done .dot {
+  background: var(--brand);
+  font-size: 22rpx;
+  box-shadow: 0 4rpx 12rpx rgba(46, 158, 107, 0.3);
+}
+
+.dot-label {
+  margin-top: 14rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: var(--text-3);
+  letter-spacing: 2rpx;
+  transition: color 0.3s;
+}
+.dot-item.on .dot-label {
+  color: var(--brand-deep);
+  font-size: 30rpx;
+}
+.dot-item.done .dot-label {
+  color: var(--brand);
+}
+
+/* 连线：上一轮完成即点亮（从左向右填充，绿色渐变） */
+.dot-line {
+  flex: 1;
+  max-width: 132rpx;
+  height: 8rpx;
+  border-radius: 999rpx;
+  margin: 14rpx 14rpx 0;
+  background-color: #C6D5CC;
+  background-image: linear-gradient(90deg, #1E8E5B 0%, #3EC98C 100%);
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+  transition: background-size 0.45s ease, box-shadow 0.45s ease;
+}
+.dot-line.done {
+  background-size: 100% 100%;
+  box-shadow: 0 3rpx 12rpx rgba(46, 158, 107, 0.45);
+}
+
+@keyframes breathe {
+  0%, 100% { box-shadow: 0 0 0 8rpx rgba(46, 158, 107, 0.16); }
+  50% { box-shadow: 0 0 0 14rpx rgba(46, 158, 107, 0.06); }
+}

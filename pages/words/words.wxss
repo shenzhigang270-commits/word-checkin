@@ -1,0 +1,139 @@
+.words {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.search-wrap {
+  padding: 16rpx 24rpx 0;
+  background: var(--bg);
+}
+
+/* 横向滚动：标签多/带角标时保持单行，不再换行 */
+.tabs-scroll {
+  flex-shrink: 0;
+  width: 100%;
+  white-space: nowrap;
+}
+.tabs-scroll ::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+.tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 10rpx;
+  padding: 10rpx 24rpx 4rpx;
+}
+.tab {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  font-size: 24rpx;
+  color: var(--text-2);
+  background: #fff;
+  border-radius: 999rpx;
+  padding: 8rpx 22rpx;
+}
+.tab.on {
+  background: var(--brand);
+  color: #fff;
+  font-weight: 600;
+}
+/* 错题数量角标 */
+.tab-badge {
+  min-width: 28rpx;
+  height: 28rpx;
+  line-height: 28rpx;
+  padding: 0 7rpx;
+  margin-left: 6rpx;
+  border-radius: 999rpx;
+  background: #E46A4E;
+  color: #fff;
+  font-size: 20rpx;
+  font-weight: 600;
+  text-align: center;
+  box-sizing: border-box;
+}
+.tab.on .tab-badge {
+  background: #fff;
+  color: var(--brand);
+}
+
+.count {
+  font-size: 22rpx;
+  color: var(--text-3);
+  padding: 4rpx 32rpx 12rpx;
+}
+
+.list {
+  flex: 1;
+  padding: 0 32rpx;
+  box-sizing: border-box;
+}
+.word-item {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 26rpx 28rpx;
+  margin-bottom: 16rpx;
+}
+.wi-main {
+  flex: 1;
+  min-width: 0;
+}
+.wi-word {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+.wi-text {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+.wi-sub {
+  margin-top: 6rpx;
+  font-size: 24rpx;
+  color: var(--text-3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.wi-star {
+  font-size: 44rpx;
+  color: #CBD5CE;
+  padding: 8rpx;
+}
+.wi-star.on {
+  color: var(--accent);
+}
+
+/* 错题本：再刷按钮 */
+.wi-retest {
+  flex-shrink: 0;
+  background: var(--brand);
+  color: #fff;
+  font-size: 24rpx;
+  font-weight: 600;
+  padding: 14rpx 24rpx;
+  border-radius: 999rpx;
+}
+.wi-retest:active {
+  background: var(--brand-deep);
+}
+.tag-wrong {
+  background: #FDF3E7;
+  color: var(--warn);
+}
+.tag-grade {
+  background: #FFFFFF;
+  border: 1rpx solid #D8E6DD;
+  color: var(--brand-deep);
+}
+.list-end {
+  text-align: center;
+  color: var(--text-3);
+  font-size: 24rpx;
+  padding: 60rpx 0;
+}

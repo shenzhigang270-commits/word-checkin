@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "错题重刷",
+  "navigationBarBackgroundColor": "#FAF9F4",
+  "backgroundColor": "#FAF9F4",
+  "usingComponents": {
+    "round-spell": "/components/round-spell/round-spell"
+  }
+}

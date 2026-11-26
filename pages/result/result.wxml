@@ -1,0 +1,37 @@
+<view class="page-padding result">
+  <view class="trophy card" wx:if="{{!noData}}">
+    <view class="trophy-emoji">🎉</view>
+    <view class="trophy-title">今日打卡成功</view>
+    <view class="trophy-streak">连续打卡 <text class="num fire">{{streak}}</text> 天</view>
+
+    <view class="grid">
+      <view class="g-item">
+        <text class="num g-num">{{today.new}}</text>
+        <text class="g-label">新词</text>
+      </view>
+      <view class="g-item">
+        <text class="num g-num">{{today.review}}</text>
+        <text class="g-label">复习</text>
+      </view>
+      <view class="g-item">
+        <text class="num g-num">{{today.minutes}}</text>
+        <text class="g-label">分钟</text>
+      </view>
+      <view class="g-item">
+        <text class="num g-num">{{today.accuracy}}%</text>
+        <text class="g-label">正确率</text>
+      </view>
+    </view>
+
+    <view class="eta">距离完成词库预计还需 <text class="num">{{remainDays}}</text> 天（{{finishDate}}）</view>
+
+    <button class="share-btn" open-type="share">分享打卡战绩</button>
+    <view class="home-btn" bind:tap="backHome">返回首页</view>
+  </view>
+
+  <view class="trophy card" wx:else>
+    <view class="trophy-emoji">🌙</view>
+    <view class="trophy-title">今天还没有学习记录</view>
+    <view class="home-btn" bind:tap="backHome">去首页开始学习</view>
+  </view>
+</view>

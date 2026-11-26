@@ -1,0 +1,49 @@
+.retest {
+  padding: 24rpx 32rpx 48rpx;
+}
+
+.retest-head {
+  padding: 28rpx 32rpx;
+}
+.rh-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: var(--brand-deep);
+}
+.rh-sub {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: var(--text-3);
+}
+
+.retest-body {
+  margin-top: 24rpx;
+  min-height: 500rpx;
+}
+
+.retest-word {
+  margin-top: 24rpx;
+  padding: 28rpx 32rpx;
+}
+.rw-row {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+.rw-word {
+  font-size: 36rpx;
+  font-weight: 700;
+}
+.rw-tag {
+  font-size: 22rpx;
+  color: var(--warn);
+  background: #FDF3E7;
+  padding: 6rpx 16rpx;
+  border-radius: 999rpx;
+}
+.rw-sub {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 26rpx;
+  color: var(--text-2);
+}

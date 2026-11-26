@@ -1,0 +1,68 @@
+<view class="page-padding">
+  <view class="section-title">词库</view>
+  <view class="card">
+    <view
+      wx:for="{{books}}"
+      wx:key="bookId"
+      class="book-row {{item.active ? 'active' : ''}} {{item.locked ? 'locked' : ''}}"
+      data-book-id="{{item.bookId}}"
+      data-locked="{{item.locked}}"
+      bind:tap="onBookTap"
+    >
+      <view class="book-info">
+        <text class="book-name">{{item.name}}</text>
+        <text class="book-meta">{{item.total}} 词 · v{{item.version}}</text>
+      </view>
+      <text class="book-state">{{item.locked ? '即将上线' : (item.active ? '使用中 ✓' : '')}}</text>
+    </view>
+  </view>
+
+  <view class="section-title">每日计划</view>
+  <view class="card">
+    <view class="row">
+      <view class="row-label">
+        <text>每日新词</text>
+        <text class="row-sub">建议 10 个，约 15 分钟</text>
+      </view>
+      <t-stepper value="{{settings.dailyNew}}" min="5" max="50" step="5" theme="filled" bind:change="onDailyNew" />
+    </view>
+    <view class="row">
+      <view class="row-label">
+        <text>每日复习上限</text>
+        <text class="row-sub">到期词超出时按最早到期截取</text>
+      </view>
+      <t-stepper value="{{settings.reviewMax}}" min="10" max="100" step="10" theme="filled" bind:change="onReviewMax" />
+    </view>
+    <view class="row">
+      <view class="row-label">
+        <text>先复习后新词</text>
+        <text class="row-sub">关闭则 2:1 混排穿插</text>
+      </view>
+      <t-switch value="{{settings.reviewFirst}}" bind:change="onReviewFirst" />
+    </view>
+    <view class="row">
+      <view class="row-label">
+        <text>自动播放发音</text>
+        <text class="row-sub">认读、拼读进入单词时自动朗读</text>
+      </view>
+      <t-switch value="{{settings.autoPlay}}" bind:change="onAutoPlay" />
+    </view>
+    <view class="row">
+      <view class="row-label">
+        <text>跟读通过分</text>
+        <text class="row-sub">跟读评测达到该分数即算通过</text>
+      </view>
+      <t-stepper value="{{settings.readPass}}" min="60" max="100" step="5" theme="filled" bind:change="onReadPass" />
+    </view>
+  </view>
+
+  <view class="eta card">
+    <view class="eta-title">预估</view>
+    <view class="eta-body">
+      当前设置下，完成 <text class="num">{{books[0].total}}</text> 个词约需
+      <text class="num eta-days">{{estimate}}</text> 天
+      <text class="eta-date">（预计 {{finishDate}} 完成）</text>
+    </view>
+    <view class="eta-hint">遗忘曲线收尾期约 30 天已计入；中途加大每日新词量可提前完成</view>
+  </view>
+</view>

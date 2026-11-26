@@ -1,0 +1,12 @@
+{
+  "navigationBarTitleText": "学习中",
+  "navigationBarBackgroundColor": "#FAF9F4",
+  "backgroundColor": "#FAF9F4",
+  "disableScroll": true,
+  "usingComponents": {
+    "progress-dots": "/components/progress-dots/progress-dots",
+    "round-read": "/components/round-read/round-read",
+    "round-spell": "/components/round-spell/round-spell",
+    "round-match": "/components/round-match/round-match"
+  }
+}

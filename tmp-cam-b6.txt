@@ -1,0 +1,43 @@
+am|/əm/|v.|是（be 的第一人称单数）|am|I am a student|我是一名学生|C
+analyze|/ˈænəlaɪz/|v.|分析|an-a-lyze|We analyzed the results|我们分析了结果|C
+are|/ɑː/|v.|是（be 的复数及第二人称）|are|You are my best friend|你是我最好的朋友|C
+backward|/ˈbækwəd/|adj.&adv.|向后的（地）；退步的|back-ward|He took a backward step|他后退了一步|C
+behavior|/bɪˈheɪvjə/|n.|行为；举止|be-hav-ior|His behavior improved a lot|他的行为大有改进|C
+being|/ˈbiːɪŋ/|v.|be 的现在分词；存在|be-ing|He is being very careful|他现在非常小心|C
+bore|/bɔː/|v.|使厌烦|bore|Long meetings bore me|冗长的会议让我厌烦|C
+cautious|/ˈkɔːʃəs/|adj.|谨慎的；小心的|cau-tious|Be cautious when crossing the road|过马路时要小心|C
+color|/ˈkʌlə/|n.|颜色；v. 为……着色|col-or|What color is your school bag|你的书包是什么颜色|C
+convenience|/kənˈviːniəns/|n.|便利；方便|con-ve-nience|Online payment is a great convenience|在线支付非常方便|C
+criticise|/ˈkrɪtɪsaɪz/|v.|批评|crit-i-cise|Do not criticise him in public|不要当众批评他|C
+debt|/det/|n.|债务；欠款|debt|He finally paid off his debt|他终于还清了债务|C
+dialog|/ˈdaɪəlɒɡ/|n.|对话|di-a-log|Read the dialog with your partner|和同桌朗读这段对话|C
+drown|/draʊn/|v.|淹没；溺死|drown|The loud music drowned out her voice|喧闹的音乐淹没了她的声音|C
+enthusiastic|/ɪnˌθjuːziˈæstɪk/|adj.|热情的|en-thu-si-as-tic|She is enthusiastic about music|她对音乐充满热情|C
+excite|/ɪkˈsaɪt/|v.|使兴奋；激起|ex-cite|The good news excited everyone|这个好消息让大家兴奋|C
+export|/ɪkˈspɔːt/|v.&n.|出口；输出|ex-port|The country exports tea and silk|这个国家出口茶叶和丝绸|C
+faint|/feɪnt/|adj.|微弱的；模糊的|faint|There was a faint light in the window|窗户里透出微弱的光|C
+fame|/feɪm/|n.|名声；名气|fame|The young singer rose to fame quickly|这位年轻歌手迅速成名|C
+favor|/ˈfeɪvə/|n.|恩惠；帮助|fa-vor|Can you do me a favor|你能帮我个忙吗|C
+feather|/ˈfeðə/|n.|羽毛|feath-er|The bird dropped a feather|鸟儿掉落了一根羽毛|C
+fence|/fens/|n.|栅栏；围栏|fence|They built a fence around the garden|他们在花园周围修了栅栏|C
+fluent|/ˈfluːənt/|adj.|流利的；流畅的|flu-ent|She is fluent in three languages|她能流利地说三种语言|C
+folk|/fəʊk/|n.|民间的；人们|folk|He enjoys folk music|他喜欢民间音乐|C
+fulfil|/fʊlˈfɪl/|v.|履行；实现|ful-fil|You should fulfil your promise|你应该履行诺言|C
+gray|/ɡreɪ/|adj.|灰色的；灰白的|gray|The sky turned gray before the rain|下雨前天空变得灰暗|C
+hi|/haɪ/|int.|嗨（问候语）|hi|Hi, long time no see|嗨，好久不见|C
+honor|/ˈɒnə/|n.|荣誉；尊敬|hon-or|It is an honor to speak here|能在这里发言很荣幸|C
+humor|/ˈhjuːmə/|n.|幽默；幽默感|hu-mor|The article is full of humor|这篇文章充满幽默|C
+labor|/ˈleɪbə/|n.|劳动|la-bor|Labor makes life better|劳动让生活更美好|C
+math|/mæθ/|n.|数学|math|Math is my favorite subject|数学是我最喜欢的科目|C
+neighbor|/ˈneɪbə/|n.|邻居|neigh-bor|My neighbor waters my plants|邻居帮我浇花|C
+OK|/ˌəʊˈkeɪ/|adj.&adv.|好；可以|OK|Is everything OK with you|你一切都好吗|C
+scare|/skeə/|v.|惊吓；受惊|scare|The noise scared the baby|响声吓到了婴儿|C
+statistic|/stəˈtɪstɪk/|n.|统计数据；一项数据|sta-tis-tic|This statistic surprised the experts|这个统计数据让专家惊讶|C
+theater|/ˈθɪətə/|n.|剧院；戏剧|the-a-ter|We watched a play at the theater|我们在剧院看了一场戏|C
+toward|/təˈwɔːd/|prep.|朝；向|to-ward|He walked toward the station|他朝车站走去|C
+whom|/huːm/|pron.|谁（宾格）|whom|To whom did you give the letter|你把信给谁了|C
+ID|/ˌaɪ ˈdiː/|n.|身份证|ID|Please show your ID at the gate|请在入口处出示身份证|K
+Mr|/ˈmɪstə/|n.|先生|Mr|Mr Smith teaches us English|史密斯先生教我们英语|K
+Mrs|/ˈmɪsɪz/|n.|夫人；太太|Mrs|Mrs Brown is our class teacher|布朗夫人是我们的班主任|K
+Ms|/mɪz/|n.|女士|Ms|Ms Lee is the new manager|李女士是新经理|K
+alphabet|/ˈælfəbet/|n.|字母表|al-pha-bet|The English alphabet has 26 letters|英语字母表有 26 个字母|P

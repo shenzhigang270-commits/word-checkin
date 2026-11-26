@@ -1,0 +1,88 @@
+.result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.trophy {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 64rpx 40rpx 48rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.trophy-emoji {
+  font-size: 96rpx;
+}
+.trophy-title {
+  margin-top: 24rpx;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: var(--text-1);
+}
+.trophy-streak {
+  margin-top: 12rpx;
+  font-size: 28rpx;
+  color: var(--text-2);
+}
+.fire {
+  color: var(--warn);
+  font-size: 36rpx;
+}
+
+.grid {
+  display: flex;
+  width: 100%;
+  margin-top: 48rpx;
+  background: var(--bg);
+  border-radius: 20rpx;
+  padding: 32rpx 0;
+}
+.g-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.g-num {
+  font-size: 44rpx;
+  color: var(--brand-deep);
+}
+.g-label {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: var(--text-3);
+}
+
+.eta {
+  margin-top: 32rpx;
+  font-size: 24rpx;
+  color: var(--text-3);
+}
+
+.share-btn {
+  margin-top: 48rpx;
+  width: 100%;
+  background: var(--brand);
+  color: #fff;
+  border-radius: 24rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+  line-height: 96rpx;
+  padding: 0;
+  border: none;
+  box-shadow: 0 8rpx 24rpx rgba(46, 158, 107, 0.3);
+}
+.share-btn::after {
+  border: none;
+}
+.share-btn:active {
+  background: var(--brand-deep);
+}
+.home-btn {
+  margin-top: 24rpx;
+  text-align: center;
+  font-size: 28rpx;
+  color: var(--text-2);
+  padding: 16rpx 0;
+}

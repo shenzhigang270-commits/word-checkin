@@ -1,0 +1,16 @@
+<view class="dots">
+  <view class="dot-item {{current > 1 ? 'done' : ''}} {{current === 1 ? 'on' : ''}}">
+    <view class="dot">{{current > 1 ? '✓' : ''}}</view>
+    <text class="dot-label">{{labels[0]}}</text>
+  </view>
+  <view class="dot-line {{current > 1 ? 'done' : ''}}" />
+  <view class="dot-item {{current > 2 ? 'done' : ''}} {{current === 2 ? 'on' : ''}}">
+    <view class="dot">{{current > 2 ? '✓' : ''}}</view>
+    <text class="dot-label">{{labels[1]}}</text>
+  </view>
+  <view class="dot-line {{current > 2 ? 'done' : ''}}" />
+  <view class="dot-item {{current === 3 ? 'on' : ''}}">
+    <view class="dot" />
+    <text class="dot-label">{{labels[2]}}</text>
+  </view>
+</view>

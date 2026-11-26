@@ -1,0 +1,68 @@
+<view class="read-card" wx:if="{{word}}">
+  <view class="grade-chip" wx:if="{{word.gradeName}}">{{word.gradeName}}</view>
+  <view class="word">{{word.word}}</view>
+  <view class="phonetic">{{word.phonetic}}</view>
+  <view class="meaning">{{word.pos}} {{word.meaning}}</view>
+
+  <!-- 音节拆分提示（自然拼读） -->
+  <view class="syllables">
+    <text class="syl-label">音节</text>
+    <view class="syl-list">
+      <text class="syl-item" wx:for="{{word.syllables}}" wx:key="index">{{item}}</text>
+    </view>
+  </view>
+
+  <!-- 常用搭配 -->
+  <view class="phrases" wx:if="{{word.phrases.length}}">
+    <view class="phrases-title">常用搭配</view>
+    <view
+      class="phrase"
+      wx:for="{{word.phrases}}"
+      wx:key="en"
+      data-en="{{item.en}}"
+      bind:tap="onPhraseTap"
+    >
+      <view class="phrase-main">
+        <text class="ph-en">{{item.en}}</text>
+        <text class="ph-zh">{{item.zh}}</text>
+      </view>
+      <text class="ph-play" wx:if="{{ttsOk}}">🔊</text>
+    </view>
+  </view>
+
+  <view class="wave {{playing || recState === 'recording' ? 'on' : ''}}">
+    <view class="bar b1" />
+    <view class="bar b2" />
+    <view class="bar b3" />
+    <view class="bar b4" />
+    <view class="bar b5" />
+  </view>
+
+  <view class="audio-row" wx:if="{{ttsOk}}">
+    <view class="audio-btn" bind:tap="play">
+      <t-icon name="sound" size="44rpx" />
+      <text>播放</text>
+    </view>
+    <view class="audio-btn eval {{recState}}" wx:if="{{asrOk}}" bind:tap="startEval">
+      <t-icon name="microphone" size="44rpx" />
+      <text>{{recState === 'recording' ? '正在听…' : (recState === 'pass' ? '已通过' : '跟读评测')}}</text>
+    </view>
+  </view>
+
+  <view class="eval-tip" wx:if="{{recState === 'recording'}}">请朗读这个单词，读完自动结束</view>
+  <view class="eval-card pass" wx:elif="{{recState === 'pass'}}">
+    <text class="eval-score">{{lastScore}}</text>
+    <text class="eval-unit">分 · 发音标准 ✓</text>
+  </view>
+  <view class="eval-card fail" wx:elif="{{recState === 'fail'}}">
+    <text class="eval-score">{{lastScore}}</text>
+    <text class="eval-unit">分 · 未达到 {{passline}} 分</text>
+    <text class="eval-said" wx:if="{{lastSaid}}">识别到：{{lastSaid}}</text>
+    <text class="eval-hint">{{attempts >= 2 ? '先点「播放」听一遍再试' : '再读一次试试'}}</text>
+  </view>
+
+  <view class="actions">
+    <view class="btn ghost" bind:tap="onLater">稍后再记</view>
+    <view class="btn primary" bind:tap="onDone">我记住了</view>
+  </view>
+</view>

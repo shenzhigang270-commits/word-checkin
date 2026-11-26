@@ -1,0 +1,34 @@
+<view class="match" wx:if="{{words.length}}">
+  <view class="match-head">
+    <text>将单词与释义配对</text>
+    <text class="match-count">{{matchedCount || 0}}/{{words.length}}</text>
+  </view>
+
+  <view class="cols">
+    <!-- 左列：英文 -->
+    <view class="col">
+      <view
+        wx:for="{{leftList}}"
+        wx:key="id"
+        class="cell left {{matched[item.id] ? 'locked' : ''}} {{selectedLeft === item.id ? 'selected' : ''}} {{wrongPair && wrongPair.left === item.id ? 'wrong' : ''}}"
+        data-id="{{item.id}}"
+        bind:tap="onLeft"
+      >{{item.word}}</view>
+    </view>
+    <!-- 右列：中文 -->
+    <view class="col">
+      <view
+        wx:for="{{rightList}}"
+        wx:key="id"
+        class="cell right {{matched[item.id] ? 'locked' : ''}} {{selectedLeft && selectedLeft !== item.id ? 'dim' : ''}} {{wrongPair && wrongPair.right === item.id ? 'wrong' : ''}}"
+        data-id="{{item.id}}"
+        bind:tap="onRight"
+      >
+        <text>{{item.meaning}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="match-tip">先点英文，再点对应的中文</view>
+  <view class="finish" wx:if="{{finished}}">🎉 本组完成</view>
+</view>

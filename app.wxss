@@ -1,0 +1,91 @@
+/* ============ 单词轻松刷 · 清新绿主题（详见 docs/设计说明书.md §8.4） ============ */
+page {
+  /* 品牌色 */
+  --brand: #2E9E6B;
+  --brand-deep: #1F7A50;
+  --brand-light: #E6F5EC;
+  /* 背景与卡片 */
+  --bg: #FAF9F4;
+  --card: #FFFFFF;
+  /* 文字 */
+  --text-1: #1F2A24;
+  --text-2: #5C6B62;
+  --text-3: #9AA8A0;
+  /* 功能色 */
+  --warn: #E8893A;
+  --accent: #F5C64F;
+  --danger: #D9604C;
+
+  background: var(--bg);
+  color: var(--text-1);
+  font-size: 28rpx;
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+/* TDesign 主题变量映射（覆盖默认品牌色为清新绿） */
+page {
+  --td-brand-color: #2E9E6B;
+  --td-brand-color-active: #1F7A50;
+  --td-brand-color-light: #E6F5EC;
+  --td-brand-color-focus: rgba(46, 158, 107, 0.15);
+  --td-radius-large: 24rpx;
+  --td-radius-medium: 16rpx;
+}
+
+/* ---------- 通用工具类（页面复用） ---------- */
+.card {
+  background: var(--card);
+  border-radius: 24rpx;
+  padding: 32rpx;
+  box-shadow: 0 6rpx 24rpx rgba(31, 122, 80, 0.06);
+}
+
+.card + .card {
+  margin-top: 24rpx;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: var(--text-1);
+  margin: 32rpx 8rpx 16rpx;
+}
+
+.text-secondary {
+  color: var(--text-2);
+}
+
+.text-weak {
+  color: var(--text-3);
+}
+
+.page-padding {
+  padding: 24rpx 32rpx 48rpx;
+}
+
+/* 数字强调 */
+.num {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 状态标签 */
+.tag {
+  display: inline-block;
+  font-size: 20rpx;
+  line-height: 1;
+  padding: 8rpx 14rpx;
+  border-radius: 999rpx;
+}
+.tag-new {
+  background: var(--brand-light);
+  color: var(--brand-deep);
+}
+.tag-done {
+  background: #F0F4F1;
+  color: var(--text-3);
+}
+.tag-master {
+  background: #FFF6DC;
+  color: #B8890A;
+}

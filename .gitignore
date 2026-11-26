@@ -1,0 +1,8 @@
+# 依赖与构建
+node_modules/
+
+# 本地运行产物 / 日志 / 临时输出
+*.log
+preview-qr.png
+preview-info.json
+data/lexicon.bak.js

@@ -1,0 +1,38 @@
+<view class="study">
+  <view class="study-top">
+    <progress-dots current="{{round}}" />
+    <view class="study-count">
+      <text class="num">{{round === 3 ? groupIdx + 1 : idx + 1}}</text>
+      <text class="sep">/</text>
+      <text>{{round === 3 ? groups.length : total}}</text>
+    </view>
+  </view>
+
+  <view class="study-meta">
+    <text wx:if="{{freshCount}}" class="meta-chip chip-new">新词 {{freshCount}}</text>
+    <text wx:if="{{reviewCount}}" class="meta-chip chip-review">复习 {{reviewCount}}</text>
+  </view>
+
+  <view class="round-wrap card">
+    <block wx:if="{{round === 1}}">
+      <round-read
+        word="{{currentWord}}"
+        auto-play="{{autoPlay}}"
+        passline="{{readPass}}"
+        bind:done="onReadDone"
+        bind:later="onReadLater"
+      />
+    </block>
+    <block wx:elif="{{round === 2}}">
+      <round-spell word="{{currentWord}}" pool="{{syllablePool}}" auto-play="{{autoPlay}}" bind:result="onSpellResult" />
+    </block>
+    <block wx:else>
+      <round-match words="{{currentGroup}}" bind:done="onMatchDone" />
+    </block>
+  </view>
+
+  <view class="empty" wx:if="{{empty}}">
+    <text class="empty-title">今日任务已完成 🎉</text>
+    <text class="empty-sub">去休息一下吧，明天会有新的单词等你</text>
+  </view>
+</view>

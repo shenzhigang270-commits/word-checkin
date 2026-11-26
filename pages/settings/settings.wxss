@@ -1,0 +1,81 @@
+.book-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28rpx 24rpx;
+  border-radius: 16rpx;
+}
+.book-row + .book-row {
+  border-top: 2rpx solid #F0F3F0;
+}
+.book-row.active {
+  background: var(--brand-light);
+}
+.book-row.locked {
+  opacity: 0.45;
+}
+.book-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+.book-name {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+.book-meta {
+  font-size: 22rpx;
+  color: var(--text-3);
+}
+.book-state {
+  font-size: 24rpx;
+  color: var(--brand-deep);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 26rpx 24rpx;
+}
+.row + .row {
+  border-top: 2rpx solid #F0F3F0;
+}
+.row-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+  font-size: 30rpx;
+}
+.row-sub {
+  font-size: 22rpx;
+  color: var(--text-3);
+}
+
+.eta {
+  margin-top: 24rpx;
+}
+.eta-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+.eta-body {
+  font-size: 28rpx;
+  color: var(--text-1);
+  line-height: 1.7;
+}
+.eta-days {
+  color: var(--brand-deep);
+  font-size: 40rpx;
+}
+.eta-date {
+  font-size: 24rpx;
+  color: var(--text-3);
+}
+.eta-hint {
+  margin-top: 16rpx;
+  font-size: 22rpx;
+  color: var(--text-3);
+  line-height: 1.6;
+}

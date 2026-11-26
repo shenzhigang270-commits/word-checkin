@@ -1,0 +1,51 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/words/words",
+    "pages/profile/profile",
+    "pages/study/study",
+    "pages/result/result",
+    "pages/settings/settings",
+    "pages/retest/retest"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#FAF9F4",
+    "navigationBarTitleText": "单词轻松刷",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FAF9F4"
+  },
+  "tabBar": {
+    "color": "#9AA8A0",
+    "selectedColor": "#2E9E6B",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "images/tab/home.png",
+        "selectedIconPath": "images/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/words/words",
+        "text": "词表",
+        "iconPath": "images/tab/list.png",
+        "selectedIconPath": "images/tab/list-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "images/tab/me.png",
+        "selectedIconPath": "images/tab/me-active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "plugins": {
+    "WechatSI": {
+      "version": "0.3.6",
+      "provider": "wx069ba97219f66d99"
+    }
+  },
+  "lazyCodeLoading": "requiredComponents"
+}

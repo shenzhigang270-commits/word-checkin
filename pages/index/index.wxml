@@ -1,0 +1,75 @@
+<view class="page-padding">
+  <view class="hello">
+    <view>
+      <view class="greeting">{{greeting}}，今天也要加油</view>
+      <view class="date">{{dateLabel}}</view>
+    </view>
+    <view class="gear" bind:tap="goSettings">
+      <t-icon name="setting" size="44rpx" />
+    </view>
+  </view>
+
+  <!-- 今日任务 Hero -->
+  <view class="hero card">
+    <block wx:if="{{taskState === 'ready'}}">
+      <view class="hero-title">今日任务</view>
+      <view class="hero-tasks">
+        <view class="hero-task">
+          <text class="num big">{{freshCount}}</text>
+          <text class="sub">个新词</text>
+        </view>
+        <view class="hero-divider" />
+        <view class="hero-task">
+          <text class="num big">{{reviewCount}}</text>
+          <text class="sub">个复习</text>
+        </view>
+      </view>
+      <view class="hero-btn" bind:tap="goStudy">{{resumeLabel}}</view>
+    </block>
+    <block wx:else>
+      <view class="hero-done">🎉</view>
+      <view class="hero-title center">今日打卡已完成</view>
+      <view class="hero-btn ghost" bind:tap="goStudy">查看今日成果</view>
+    </block>
+  </view>
+
+  <!-- 连续打卡 & 本周 -->
+  <view class="week card">
+    <view class="week-head">
+      <text class="week-title">连续打卡</text>
+      <text class="week-streak"><text class="num fire">{{streak}}</text> 天 🔥</text>
+    </view>
+    <view class="week-row">
+      <view wx:for="{{last7}}" wx:key="date" class="week-day">
+        <view class="dot {{item.done ? 'on' : ''}} {{item.isToday ? 'today' : ''}}" />
+        <text class="week-label">{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 词库进度 -->
+  <view class="progress card">
+    <view class="progress-head">
+      <text>词库进度（{{bookName}}）</text>
+      <text class="text-secondary">{{stats.learned}}/{{stats.total}}</text>
+    </view>
+    <view class="progress-bar">
+      <view class="progress-inner" style="width: {{percent}}%" />
+    </view>
+    <view class="progress-grid">
+      <view class="pg-item">
+        <text class="num pg-num">{{stats.reviewing}}</text>
+        <text class="pg-label">复习中</text>
+      </view>
+      <view class="pg-item">
+        <text class="num pg-num gold">{{stats.mastered}}</text>
+        <text class="pg-label">已掌握</text>
+      </view>
+      <view class="pg-item">
+        <text class="num pg-num">{{stats.notLearned}}</text>
+        <text class="pg-label">待学习</text>
+      </view>
+    </view>
+    <view class="progress-eta">按当前节奏，预计 <text class="num eta">{{finishDate}}</text> 完成（约 {{remainDays}} 天）</view>
+  </view>
+</view>

@@ -1,0 +1,46 @@
+<view class="spell {{state === 'wrong' ? 'shake' : ''}}" wx:if="{{word}}">
+  <view class="hint">
+    <text class="hint-grade" wx:if="{{word.gradeName}}">{{word.gradeName}}</text>
+    <text class="hint-pos">{{word.pos}}</text>
+    <text class="hint-meaning">{{word.meaning}}</text>
+    <text class="hint-play {{playing ? 'on' : ''}}" wx:if="{{ttsOk}}" bind:tap="play">🔊</text>
+  </view>
+
+  <!-- 拼装槽位 -->
+  <view class="slots">
+    <view
+      wx:for="{{slots}}"
+      wx:key="index"
+      class="slot {{state === 'success' ? 'ok' : ''}}"
+      data-index="{{index}}"
+      bind:tap="removeSlot"
+    >
+      <text wx:if="{{item.text}}">{{item.text}}</text>
+      <view wx:else class="slot-empty" />
+    </view>
+  </view>
+
+  <!-- 成功态：完整单词展示 -->
+  <view class="full-word" wx:if="{{state === 'success'}}">
+    <text class="fw">{{word.word}}</text>
+    <text class="fm">{{word.phonetic}} · {{word.meaning}}</text>
+  </view>
+
+  <!-- 候选块 -->
+  <view class="candidates">
+    <view
+      wx:for="{{candidates}}"
+      wx:key="key"
+      class="cand {{item.used ? 'used' : ''}}"
+      data-index="{{index}}"
+      bind:tap="pickCandidate"
+    >{{item.text}}</view>
+  </view>
+
+  <view class="tip" wx:if="{{state === 'input'}}">点选音节块拼出单词（可点已填块撤回）</view>
+  <view class="tip warn" wx:if="{{state === 'wrong'}}">拼错了，再试一次</view>
+  <view class="tip reveal" wx:if="{{state === 'reveal'}}">
+    正确拼写已展示，明天会再见到它
+    <view class="btn primary" bind:tap="onContinue">继续</view>
+  </view>
+</view>

@@ -1,0 +1,49 @@
+<view class="words">
+  <view class="search-wrap">
+    <t-search placeholder="搜索单词或释义" value="{{keyword}}" bind:change="onSearch" bind:clear="onClear" />
+  </view>
+
+  <scroll-view scroll-x class="tabs-scroll" enhanced show-scrollbar="{{false}}">
+    <view class="tabs">
+      <view
+        wx:for="{{tabs}}"
+        wx:key="key"
+        class="tab {{filter === item.key ? 'on' : ''}}"
+        data-key="{{item.key}}"
+        bind:tap="onTab"
+      >
+        <text>{{item.label}}</text>
+        <text class="tab-badge" wx:if="{{item.key === 'wrong' && wrongCount}}">{{wrongCount}}</text>
+      </view>
+    </view>
+  </scroll-view>
+
+  <view class="count">共 {{total}} 个词</view>
+
+  <scroll-view scroll-y class="list">
+    <view class="word-item card" wx:for="{{list}}" wx:key="id">
+      <view class="wi-main">
+        <view class="wi-word">
+          <text class="wi-text">{{item.word}}</text>
+          <text class="tag tag-grade" wx:if="{{item.gradeName}}">{{item.gradeName}}</text>
+          <text class="tag {{item.state === 'mastered' ? 'tag-master' : item.state === 'learning' ? 'tag-new' : 'tag-done'}}">{{item.stateLabel}}</text>
+          <text class="tag tag-wrong" wx:if="{{item.wrong}}">错 ×{{item.wrong}}</text>
+        </view>
+        <view class="wi-sub">{{item.phonetic}} · {{item.pos}} {{item.meaning}}</view>
+      </view>
+      <view
+        wx:if="{{filter === 'wrong'}}"
+        class="wi-retest"
+        data-id="{{item.id}}"
+        catch:tap="goRetest"
+      >再刷一次</view>
+      <view
+        wx:else
+        class="wi-star {{item.starred ? 'on' : ''}}"
+        data-id="{{item.id}}"
+        catch:tap="onStar"
+      >{{item.starred ? '★' : '☆'}}</view>
+    </view>
+    <view class="list-end" wx:if="{{!list.length}}">暂无匹配的单词</view>
+  </scroll-view>
+</view>

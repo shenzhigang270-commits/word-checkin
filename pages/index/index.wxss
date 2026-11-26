@@ -1,0 +1,186 @@
+.hello {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 24rpx 8rpx 32rpx;
+}
+.greeting {
+  font-size: 38rpx;
+  font-weight: 700;
+  color: var(--text-1);
+}
+.date {
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: var(--text-3);
+}
+.gear {
+  padding: 12rpx;
+  color: var(--text-2);
+}
+
+/* Hero */
+.hero {
+  padding: 48rpx 40rpx;
+}
+.hero-title {
+  font-size: 28rpx;
+  color: var(--text-2);
+  margin-bottom: 32rpx;
+}
+.hero-title.center {
+  text-align: center;
+  margin-top: 16rpx;
+}
+.hero-done {
+  text-align: center;
+  font-size: 88rpx;
+}
+.hero-tasks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 56rpx;
+  margin-bottom: 40rpx;
+}
+.hero-task {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.big {
+  font-size: 72rpx;
+  color: var(--brand-deep);
+}
+.hero-task .sub {
+  margin-top: 6rpx;
+  font-size: 24rpx;
+  color: var(--text-3);
+}
+.hero-divider {
+  width: 2rpx;
+  height: 72rpx;
+  background: #E3E8E4;
+}
+.hero-btn {
+  background: var(--brand);
+  color: #fff;
+  text-align: center;
+  padding: 28rpx 0;
+  border-radius: 24rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+  box-shadow: 0 10rpx 28rpx rgba(46, 158, 107, 0.28);
+}
+.hero-btn:active {
+  background: var(--brand-deep);
+}
+.hero-btn.ghost {
+  background: var(--brand-light);
+  color: var(--brand-deep);
+  box-shadow: none;
+  margin-top: 32rpx;
+}
+
+/* 打卡周条 */
+.week-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28rpx;
+}
+.week-title {
+  font-size: 28rpx;
+  font-weight: 600;
+}
+.week-streak {
+  font-size: 26rpx;
+  color: var(--text-2);
+}
+.fire {
+  color: var(--warn);
+  font-size: 34rpx;
+}
+.week-row {
+  display: flex;
+  justify-content: space-between;
+}
+.week-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10rpx;
+}
+.dot {
+  width: 44rpx;
+  height: 44rpx;
+  border-radius: 50%;
+  background: #EEF1ED;
+}
+.dot.on {
+  background: var(--brand);
+  box-shadow: 0 4rpx 12rpx rgba(46, 158, 107, 0.3);
+}
+.dot.today {
+  border: 3rpx solid var(--brand);
+  box-sizing: border-box;
+}
+.week-label {
+  font-size: 22rpx;
+  color: var(--text-3);
+}
+
+/* 进度卡 */
+.progress-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 28rpx;
+  font-weight: 600;
+  margin-bottom: 20rpx;
+}
+.progress-bar {
+  height: 16rpx;
+  background: #EEF1ED;
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+.progress-inner {
+  height: 100%;
+  background: linear-gradient(90deg, var(--brand), #5BC98F);
+  border-radius: 999rpx;
+  transition: width 0.4s;
+}
+.progress-grid {
+  display: flex;
+  margin-top: 32rpx;
+}
+.pg-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.pg-num {
+  font-size: 40rpx;
+  color: var(--text-1);
+}
+.pg-num.gold {
+  color: #B8890A;
+}
+.pg-label {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: var(--text-3);
+}
+.progress-eta {
+  margin-top: 32rpx;
+  text-align: center;
+  font-size: 24rpx;
+  color: var(--text-3);
+  background: var(--bg);
+  border-radius: 12rpx;
+  padding: 16rpx 0;
+}
+.eta {
+  color: var(--brand-deep);
+}
