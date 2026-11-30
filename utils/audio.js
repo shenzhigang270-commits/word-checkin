@@ -5,7 +5,7 @@
  * 启用真实发音（发布前）：
  *  1. mp.weixin.qq.com 后台 → 设置 → 第三方设置 → 添加插件「同声传译」
  *  2. app.json 增加：
- *     "plugins": { "WechatSI": { "version": "0.3.6", "provider": "wx069ba97219f66d99" } }
+ *     "plugins": { "WechatSI": { "version": "0.3.10", "provider": "wx069ba97219f66d99" } }
  *  3. 本模块自动生效，无需改其他代码
  */
 let plugin = null
@@ -30,7 +30,8 @@ function available() {
   return plugin !== null
 }
 
-/** 播放英文单词；rate: 'normal' | 'slow'（跟读用慢速） */
+/** 播放英文单词；rate: 'normal' | 'slow'（跟读用慢速）
+ *  speed 0-100：单词播报用 60（从容清晰，90 过快显机械），跟读示范用 40 */
 function speak(text, rate = 'normal') {
   return new Promise((resolve, reject) => {
     if (!available()) {
@@ -46,7 +47,7 @@ function speak(text, rate = 'normal') {
       lang: 'en_US',
       tts: true,
       content: text,
-      speed: rate === 'slow' ? 40 : 90,
+      speed: rate === 'slow' ? 40 : 60,
       success(res) {
         cache[key] = res.filename
         play(res.filename).then(resolve).catch(reject)

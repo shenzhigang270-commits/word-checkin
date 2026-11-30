@@ -43,7 +43,7 @@
   "sitemapLocation": "sitemap.json",
   "plugins": {
     "WechatSI": {
-      "version": "0.3.6",
+      "version": "0.3.10",
       "provider": "wx069ba97219f66d99"
     }
   },
